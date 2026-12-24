@@ -1,0 +1,7 @@
+numpy
+pandas
+opencv-python
+pillow
+segno
+zxing-cpp
+pytesseract

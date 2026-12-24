@@ -1,0 +1,46 @@
+== long dev 40 test 80 words med/min/max 562.5 465 662 protected share 0.052
+past QR 1.0 WER 0.0003
+orta QR 1.0 WER 0.0061
+tam 0 alarm
+B                          0     1300
+lev  meth                            
+orta Optimal + qoida        NaN   4.3
+     Teng + qoida           NaN   3.8
+     To'liq xesh           91.2   NaN
+     To'liq xesh + alifbo  71.2   NaN
+past Optimal + qoida        NaN   1.2
+     Teng + qoida           NaN   1.0
+     To'liq xesh           12.5   NaN
+     To'liq xesh + alifbo   6.2   NaN
+tam 1 alarm
+B                           0     1300
+lev  meth                             
+orta Optimal + qoida         NaN  75.8
+     Teng + qoida            NaN  68.2
+     To'liq xesh           100.0   NaN
+     To'liq xesh + alifbo  100.0   NaN
+past Optimal + qoida         NaN  91.4
+     Teng + qoida            NaN  81.5
+     To'liq xesh           100.0   NaN
+     To'liq xesh + alifbo  100.0   NaN
+tam 1 loc
+B                          0     1300
+lev  meth                            
+orta Optimal + qoida        NaN  75.8
+     Teng + qoida           NaN  67.6
+     To'liq xesh            0.0   NaN
+     To'liq xesh + alifbo   0.0   NaN
+past Optimal + qoida        NaN  91.3
+     Teng + qoida           NaN  81.3
+     To'liq xesh            0.0   NaN
+     To'liq xesh + alifbo   0.0   NaN
+by class
+att                        amount  body  date  name  number
+lev  B    meth                                             
+orta 1300 Optimal + qoida    87.5  54.6  80.8  56.0    99.8
+          Teng + qoida       72.9  75.2  64.6  46.5    82.1
+past 1300 Optimal + qoida   100.0  57.9  99.8  99.4    99.8
+          Teng + qoida       84.6  80.2  79.0  83.1    80.6
+past 1300 diff 9.9 [5.7; 13.8] weighted 15.3 [12.9; 17.7]
+orta 1300 diff 7.5 [3.5; 11.3] weighted 12.3 [9.6; 14.9]
+theory 1300 uniform 80.9; theory 1300 opt 91.4; 

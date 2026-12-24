@@ -1,0 +1,171 @@
+== short dev 100 test 100 words med/min/max 145.0 126 164 protected share 0.078
+past QR 1.0 WER 0.0008
+orta QR 1.0 WER 0.007
+kuchli QR 1.0 WER 0.0672
+tam 0 alarm
+B                            0     400   560   800   1100
+lev    meth                                              
+kuchli Optimal + qoida        NaN   7.6   8.4  13.5  13.7
+       Optimal, qoidasiz      NaN   8.5   9.9  11.1  11.8
+       Teng + qoida           NaN   7.5  13.0  13.5  13.8
+       Teng, qoidasiz         NaN  10.6  11.1  11.7  11.9
+       To'liq xesh           98.0   NaN   NaN   NaN   NaN
+       To'liq xesh + alifbo  95.0   NaN   NaN   NaN   NaN
+orta   Optimal + qoida        NaN   6.6   6.9   4.8   4.9
+       Optimal, qoidasiz      NaN   3.7   5.0   5.8   6.0
+       Teng + qoida           NaN   7.3   5.4   4.8   4.9
+       Teng, qoidasiz         NaN   5.0   5.7   5.9   6.0
+       To'liq xesh           48.0   NaN   NaN   NaN   NaN
+       To'liq xesh + alifbo  34.0   NaN   NaN   NaN   NaN
+past   Optimal + qoida        NaN   1.0   1.0   1.0   1.0
+       Optimal, qoidasiz      NaN   1.0   1.0   1.0   1.0
+       Teng + qoida           NaN   0.9   0.9   1.0   1.0
+       Teng, qoidasiz         NaN   1.0   1.0   1.0   1.0
+       To'liq xesh            9.0   NaN   NaN   NaN   NaN
+       To'liq xesh + alifbo   4.0   NaN   NaN   NaN   NaN
+tam 1 alarm
+B                             0     400   560   800   1100
+lev    meth                                               
+kuchli Optimal + qoida         NaN  56.1  60.2  70.2  70.9
+       Optimal, qoidasiz       NaN   5.7   8.7  10.9  11.9
+       Teng + qoida            NaN  59.0  67.0  70.0  70.9
+       Teng, qoidasiz          NaN   9.6  10.5  11.9  12.0
+       To'liq xesh           100.0   NaN   NaN   NaN   NaN
+       To'liq xesh + alifbo  100.0   NaN   NaN   NaN   NaN
+orta   Optimal + qoida         NaN  89.9  92.4  93.6  94.6
+       Optimal, qoidasiz       NaN   2.6   4.0   4.7   4.9
+       Teng + qoida            NaN  83.0  88.2  93.1  94.6
+       Teng, qoidasiz          NaN   3.5   4.2   4.7   4.9
+       To'liq xesh           100.0   NaN   NaN   NaN   NaN
+       To'liq xesh + alifbo  100.0   NaN   NaN   NaN   NaN
+past   Optimal + qoida         NaN  90.4  95.4  98.6  99.7
+       Optimal, qoidasiz       NaN   8.0   8.7   8.8   9.0
+       Teng + qoida            NaN  84.9  93.3  98.1  99.6
+       Teng, qoidasiz          NaN   6.5   7.7   8.7   9.0
+       To'liq xesh           100.0   NaN   NaN   NaN   NaN
+       To'liq xesh + alifbo  100.0   NaN   NaN   NaN   NaN
+tam 1 loc
+B                            0     400   560   800   1100
+lev    meth                                              
+kuchli Optimal + qoida        NaN  52.3  56.0  65.5  66.7
+       Optimal, qoidasiz      NaN   0.7   2.3   3.6   4.0
+       Teng + qoida           NaN  55.5  62.0  65.6  66.7
+       Teng, qoidasiz         NaN   2.4   3.3   3.9   4.0
+       To'liq xesh            0.0   NaN   NaN   NaN   NaN
+       To'liq xesh + alifbo   0.0   NaN   NaN   NaN   NaN
+orta   Optimal + qoida        NaN  87.4  90.4  91.6  92.7
+       Optimal, qoidasiz      NaN   2.3   3.8   4.6   4.9
+       Teng + qoida           NaN  80.7  86.4  91.1  92.6
+       Teng, qoidasiz         NaN   3.2   4.0   4.6   4.9
+       To'liq xesh            0.0   NaN   NaN   NaN   NaN
+       To'liq xesh + alifbo   0.0   NaN   NaN   NaN   NaN
+past   Optimal + qoida        NaN  90.4  95.4  98.6  99.7
+       Optimal, qoidasiz      NaN   8.0   8.7   8.8   9.0
+       Teng + qoida           NaN  84.9  93.3  98.1  99.6
+       Teng, qoidasiz         NaN   6.5   7.7   8.7   9.0
+       To'liq xesh            0.0   NaN   NaN   NaN   NaN
+       To'liq xesh + alifbo   0.0   NaN   NaN   NaN   NaN
+by class
+att                         amount  body   date   name  number
+lev    B   meth                                               
+kuchli 400 Optimal + qoida    75.4  39.8   61.5   44.2    59.7
+           Teng + qoida       76.3  59.4   55.2   38.9    65.3
+       560 Optimal + qoida    75.7  55.8   63.5   44.7    61.3
+           Teng + qoida       70.0  76.3   66.0   61.9    60.8
+       800 Optimal + qoida    75.1  77.9   69.5   65.1    63.4
+           Teng + qoida       72.8  82.4   69.0   64.3    61.6
+orta   400 Optimal + qoida   100.0  57.2   97.7   94.7   100.0
+           Teng + qoida       83.3  84.3   85.4   76.7    85.5
+       560 Optimal + qoida   100.0  78.8   98.4   89.9    95.0
+           Teng + qoida       92.2  92.1   93.0   74.7    89.2
+       800 Optimal + qoida   100.0  93.4   99.5   80.0    95.0
+           Teng + qoida       97.2  98.0   98.0   78.3    93.8
+past   400 Optimal + qoida   100.0  52.2  100.0   99.7   100.0
+           Teng + qoida       82.6  82.0   87.2   85.6    87.0
+       560 Optimal + qoida   100.0  77.3  100.0   99.8   100.0
+           Teng + qoida       92.1  91.7   94.3   93.6    94.7
+       800 Optimal + qoida   100.0  93.0  100.0  100.0   100.0
+           Teng + qoida       97.2  98.0   98.7   97.9    98.8
+past 400 diff 5.5 [1.6; 9.1] weighted 12.0 [10.0; 13.8]
+past 560 diff 2.1 [0.2; 3.9] weighted 5.2 [4.1; 6.3]
+past 800 diff 0.5 [-0.3; 1.2] weighted 1.5 [1.0; 2.1]
+past 1100 diff 0.1 [-0.1; 0.3] weighted 0.3 [0.1; 0.5]
+orta 400 diff 6.9 [2.7; 10.9] weighted 13.0 [10.2; 16.0]
+orta 560 diff 4.2 [1.1; 7.8] weighted 7.4 [4.5; 11.1]
+orta 800 diff 0.5 [-0.2; 1.2] weighted 1.5 [1.0; 2.1]
+orta 1100 diff 0.0 [-0.2; 0.3] weighted 0.3 [0.1; 0.5]
+kuchli 400 diff -2.9 [-8.1; 2.0] weighted 0.3 [-5.5; 5.3]
+kuchli 560 diff -6.8 [-12.0; -2.1] weighted -4.1 [-9.3; 0.5]
+kuchli 800 diff 0.2 [-0.7; 1.1] weighted 1.0 [0.4; 1.7]
+kuchli 1100 diff 0.0 [-0.2; 0.3] weighted 0.2 [-0.0; 0.5]
+theory 400 uniform 84.8; theory 400 opt 90.3; theory 560 uniform 92.9; theory 560 opt 95.4; theory 800 uniform 97.8; theory 800 opt 98.6; theory 1100 uniform 99.5; theory 1100 opt 99.6; 
+== long dev 40 test 80 words med/min/max 562.5 465 662 protected share 0.052
+past QR 1.0 WER 0.0003
+orta QR 1.0 WER 0.0061
+tam 0 alarm
+B                          0     1700  2200  3300  4400
+lev  meth                                              
+orta Optimal + qoida        NaN   4.6   4.7   4.9   5.0
+     Teng + qoida           NaN   4.3   4.6   4.8   5.0
+     To'liq xesh           91.2   NaN   NaN   NaN   NaN
+     To'liq xesh + alifbo  71.2   NaN   NaN   NaN   NaN
+past Optimal + qoida        NaN   1.2   1.2   1.2   1.2
+     Teng + qoida           NaN   1.0   1.1   1.2   1.2
+     To'liq xesh           12.5   NaN   NaN   NaN   NaN
+     To'liq xesh + alifbo   6.2   NaN   NaN   NaN   NaN
+tam 1 alarm
+B                           0     1700  2200  3300  4400
+lev  meth                                               
+orta Optimal + qoida         NaN  79.1  81.1  83.2  84.8
+     Teng + qoida            NaN  74.5  78.8  83.7  84.6
+     To'liq xesh           100.0   NaN   NaN   NaN   NaN
+     To'liq xesh + alifbo  100.0   NaN   NaN   NaN   NaN
+past Optimal + qoida         NaN  95.1  97.2  99.5  99.8
+     Teng + qoida            NaN  88.6  93.8  98.3  99.4
+     To'liq xesh           100.0   NaN   NaN   NaN   NaN
+     To'liq xesh + alifbo  100.0   NaN   NaN   NaN   NaN
+tam 1 loc
+B                          0     1700  2200  3300  4400
+lev  meth                                              
+orta Optimal + qoida        NaN  79.1  81.1  83.2  84.8
+     Teng + qoida           NaN  74.0  78.5  83.6  84.6
+     To'liq xesh            0.0   NaN   NaN   NaN   NaN
+     To'liq xesh + alifbo   0.0   NaN   NaN   NaN   NaN
+past Optimal + qoida        NaN  95.0  97.2  99.5  99.8
+     Teng + qoida           NaN  88.5  93.7  98.2  99.4
+     To'liq xesh            0.0   NaN   NaN   NaN   NaN
+     To'liq xesh + alifbo   0.0   NaN   NaN   NaN   NaN
+by class
+att                        amount  body   date   name  number
+lev  B    meth                                               
+orta 1700 Optimal + qoida    87.5  71.2   80.8   56.0    99.8
+          Teng + qoida       78.8  82.9   71.7   50.4    89.0
+     2200 Optimal + qoida    87.5  80.6   81.2   56.0   100.0
+          Teng + qoida       83.3  87.9   76.0   54.0    92.7
+     3300 Optimal + qoida    87.5  91.2   81.2   56.2   100.0
+          Teng + qoida       86.7  92.3   79.4   61.7    98.3
+past 1700 Optimal + qoida   100.0  76.2   99.8   99.6    99.8
+          Teng + qoida       90.6  88.5   87.1   88.8    88.1
+     2200 Optimal + qoida   100.0  86.2  100.0   99.8   100.0
+          Teng + qoida       95.0  94.0   93.3   94.2    92.3
+     3300 Optimal + qoida   100.0  97.5  100.0  100.0   100.0
+          Teng + qoida       99.0  98.5   97.7   98.1    98.3
+past 1700 diff 6.5 [3.8; 9.0] weighted 9.6 [7.9; 11.3]
+past 2200 diff 3.5 [1.7; 5.1] weighted 5.3 [4.2; 6.4]
+past 3300 diff 1.2 [0.6; 1.7] weighted 1.5 [1.0; 2.1]
+past 4400 diff 0.4 [0.1; 0.7] weighted 0.5 [0.2; 0.8]
+orta 1700 diff 4.5 [2.0; 6.9] weighted 7.3 [5.5; 9.0]
+orta 2200 diff 2.3 [0.7; 3.8] weighted 3.8 [2.7; 4.9]
+orta 3300 diff -0.4 [-3.4; 1.2] weighted -0.4 [-3.9; 1.6]
+orta 4400 diff 0.2 [-0.0; 0.4] weighted 0.2 [0.0; 0.5]
+theory 1700 uniform 87.8; theory 1700 opt 95.1; theory 2200 uniform 93.2; theory 2200 opt 97.1; theory 3300 uniform 98.3; theory 3300 opt 99.2; theory 4400 uniform 99.5; theory 4400 opt 99.8; 
+weights all equal {('orta', 0): 4.7, ('orta', 1): 81.6, ('past', 0): 1.2, ('past', 1): 97.8}
+weights strong {('orta', 0): 4.7, ('orta', 1): 81.3, ('past', 0): 1.2, ('past', 1): 97.4}
+END-TO-END
+          alarm    loc      t  fail   n
+lev  tam                               
+orta 0    0.050  0.000  0.308     0  80
+     1    0.788  0.788  0.307     0  80
+past 0    0.012  0.000  0.297     0  80
+     1    0.950  0.950  0.304     0  80
+build s/doc 0.011014655232429504 payload bytes {302} ver {13} pages {2: 80}
